@@ -1,0 +1,20 @@
+{
+  "extends": [
+    "next/core-web-vitals",
+    "next/typescript",
+    "plugin:sonarjs/recommended",
+    "plugin:jsx-a11y/recommended",
+    "plugin:prettier/recommended",
+    "prettier"
+  ],
+  "plugins": ["sonarjs", "jsx-a11y", "prettier"],
+  "rules": {
+    "sonarjs/no-duplicate-string": "warn",
+    "sonarjs/cognitive-complexity": ["warn", 15],
+    "jsx-a11y/anchor-is-valid": "warn",
+    "prettier/prettier": "error",
+    "no-unused-vars": "off",
+    "no-console": "warn",
+    "react-hooks/set-state-in-effect": "off"
+  }
+}
